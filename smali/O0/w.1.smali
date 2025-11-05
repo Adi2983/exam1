@@ -1,0 +1,3 @@
+.class public abstract LO0/w;
+.super Ljava/lang/Object;
+.source "SourceFile"
